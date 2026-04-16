@@ -46,6 +46,7 @@ Sending personalized emails to multiple recipients is time-consuming. Copy-pasti
 | 4 | **Send Email** | Gmail node sends the generated email |
 | 5 | **Logging** | Records success/failure status |
 
+---
 
 ## 📊 Sample Output
 
@@ -58,12 +59,15 @@ Sending personalized emails to multiple recipients is time-consuming. Copy-pasti
   "timestamp": "2026-04-14T20:08:55Z"
 }
 
+---
+
 📚 Key Learnings
+
 - AI Agents can maintain context using Simple Memory
-
 - Gemini API provides high-quality email generation at low cost
-
 - n8n's visual workflow builder accelerates development
+
+---
 
 👨‍💻 Author
 
