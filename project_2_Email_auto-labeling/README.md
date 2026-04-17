@@ -67,25 +67,6 @@ text
 | 5 | **Add Label (2)** | Applies secondary label if needed |
 | 6 | **Execute** | Completes the workflow |
 
----
-
-## 📊 Sample Classification
-
-**Input Email:**
-Subject: Exclusive sponsorship opportunity for your platform
-From: partnerships@brand.com
-Body: We'd love to sponsor your newsletter reaching 10k developers...
-
-
-**AI Output:**
-```json
-{
-  "detected_label": "Sponsorship",
-  "confidence": 0.94,
-  "alternative": "Priority",
-  "reasoning": "Contains sponsorship offer with clear value proposition"
-}
-Result: Sponsorship label applied automatically.
 
 ---
 
