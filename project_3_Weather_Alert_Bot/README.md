@@ -175,9 +175,9 @@ A fully automated weather bot that sends live weather updates to your Telegram e
 
 I build automations that save time and reduce manual work.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/yourprofile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/yourusername)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/abdur-rahman-faisal/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/arFaisal043)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:arfaisal463@gmail.com)
 
 ---
 

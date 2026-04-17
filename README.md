@@ -147,9 +147,9 @@ When I automate a client's workflow, here is what they get:
 
 I am actively looking for **remote AI Automation engineering roles**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/yourprofile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/yourusername)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/abdur-rahman-faisal/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/arFaisal043)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:arfaisal463@gmail.com)
 
 **Open for:**
 - Full-time automation engineer roles
